@@ -1,0 +1,17 @@
+{
+  "name": "Cubecrate \u2014 Speedcube Rankings",
+  "short_name": "Cubecrate",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d0e15",
+  "theme_color": "#10111a",
+  "description": "A fan-made speedcube leaderboard.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
