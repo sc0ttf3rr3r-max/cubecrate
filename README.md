@@ -1,0 +1,2 @@
+# cubecrate
+The speedcube leaderboard
